@@ -31,3 +31,16 @@ Show how to start, not just what the idea is. Include the first stop, an easy ti
 - Which posts get saved or shared, and what practical value did they offer?
 - How many people try a quest or suggest the next one?
 - Which formats bring people back for the next episode?
+  
+## Visual direction:
+Open on a friend group crammed around a paper map, arguing playfully over the route. Cut between a roadside snack stop, a tiny local shop and one friend trying something new. Keep the footage handheld, a little messy and full of actual reactions. Use a bold route doodle and quick location labels as overlays.
+
+**Draft caption:**
+Group chat says “we should do something.” This is your sign to take the weird turn.
+
+Pick your Sunday side quest:
+Find the snack that only exists in your town
+Try a 30-minute beginner workshop
+Let your friend with the worst sense of direction pick the next stop
+
+Send this to your detour crew. Which quest are you claiming?
