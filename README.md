@@ -2,6 +2,12 @@
 
 A playful sample social campaign about finding small adventures close to home.
 
+## See the program
+
+- [Sample week](sample-week.md)
+- [Series playbook](series-playbook.md)
+- [Measurement and learning](measurement-and-learning.md)
+
 ## The idea
 Every weekend, people are invited to try one simple, low-pressure local adventure, especially if it's been one they've been thinking about for awhile, and share what they discover.
 
